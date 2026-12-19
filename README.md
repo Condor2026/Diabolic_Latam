@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=FF0000&center=true&vCenter=true&width=800&lines=DIABOLIC+LATAM;OSINT+%7C+Python+%7C+Termux+%7C+Linux;Web+Scraping+%7C+An%C3%A1lisis+de+Sucesos;120%2B+fuentes+%7C+26+pa%C3%ADses;Narcotr%C3%A1fico+%7C+Crimen+Organizado+%7C+Violencia;Alarma+%7C+Alertas+oficiales+%7C+Indicadores;%22Un+gran+poder...%22;PRs+Welcome+%7C+Communities+%7C+Code+is+Law" alt="Typing animation" />
 </p>
 
----
+![Condor](Diabolic_Latam.jpg)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Proyecto-DIABOLIC%20LATAM-red?style=for-the-badge" alt="Proyecto">
